@@ -1,0 +1,68 @@
+api_version = "2025-10"
+
+[[extensions]]
+name = "Hydraid Benefits USPS"
+description = "Static unique selling points above express checkout buttons"
+handle = "hydraid-benefits-usps"
+type = "ui_extension"
+uid = "a8f3c2e1-4b5d-6a7e-8f9c-0d1e2f3a4b5c"
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.block.render"
+default_placement = "WALLETS1"
+
+[settings]
+  [[settings.fields]]
+  key = "usp_1_title"
+  type = "single_line_text_field"
+  name = "USP 1 title"
+  description = "Primary line for the first benefit"
+
+  [[settings.fields]]
+  key = "usp_1_subtitle"
+  type = "single_line_text_field"
+  name = "USP 1 subtitle"
+  description = "Secondary line for the first benefit"
+
+  [[settings.fields]]
+  key = "usp_1_icon"
+  type = "single_line_text_field"
+  name = "USP 1 icon URL"
+  description = "Public image URL for the first icon"
+
+  [[settings.fields]]
+  key = "usp_2_title"
+  type = "single_line_text_field"
+  name = "USP 2 title"
+  description = "Primary line for the second benefit"
+
+  [[settings.fields]]
+  key = "usp_2_subtitle"
+  type = "single_line_text_field"
+  name = "USP 2 subtitle"
+  description = "Secondary line for the second benefit"
+
+  [[settings.fields]]
+  key = "usp_2_icon"
+  type = "single_line_text_field"
+  name = "USP 2 icon URL"
+  description = "Public image URL for the second icon"
+
+  [[settings.fields]]
+  key = "usp_3_title"
+  type = "single_line_text_field"
+  name = "USP 3 title"
+  description = "Primary line for the third benefit"
+
+  [[settings.fields]]
+  key = "usp_3_subtitle"
+  type = "single_line_text_field"
+  name = "USP 3 subtitle"
+  description = "Secondary line for the third benefit"
+
+  [[settings.fields]]
+  key = "usp_3_icon"
+  type = "single_line_text_field"
+  name = "USP 3 icon URL"
+  description = "Public image URL for the third icon"

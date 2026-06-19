@@ -1,0 +1,32 @@
+{
+  "name": "Hydraid Benefits USPS",
+  "settings": {
+    "usp_1_title": {
+      "label": "USP 1 title"
+    },
+    "usp_1_subtitle": {
+      "label": "USP 1 subtitle"
+    },
+    "usp_1_icon": {
+      "label": "USP 1 icon URL"
+    },
+    "usp_2_title": {
+      "label": "USP 2 title"
+    },
+    "usp_2_subtitle": {
+      "label": "USP 2 subtitle"
+    },
+    "usp_2_icon": {
+      "label": "USP 2 icon URL"
+    },
+    "usp_3_title": {
+      "label": "USP 3 title"
+    },
+    "usp_3_subtitle": {
+      "label": "USP 3 subtitle"
+    },
+    "usp_3_icon": {
+      "label": "USP 3 icon URL"
+    }
+  }
+}

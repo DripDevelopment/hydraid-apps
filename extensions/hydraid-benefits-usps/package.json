@@ -1,0 +1,11 @@
+{
+  "name": "hydraid-benefits-usps",
+  "private": true,
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@preact/signals": "^2.3.0",
+    "@shopify/ui-extensions": "~2025.10.0",
+    "preact": "^10.26.0"
+  }
+}
